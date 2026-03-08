@@ -1,0 +1,7 @@
+{
+  "name": "VitalPulse AI",
+  "description": "A comprehensive AI health companion providing real-time wellness guidance, personalized health tracking, and verified medical information retrieval.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
